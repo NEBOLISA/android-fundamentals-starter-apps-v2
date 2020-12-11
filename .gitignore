@@ -43,3 +43,5 @@ project.properties
 ##Gradle-based build
 .gradle
 build/
+config.bat
+node_modules
